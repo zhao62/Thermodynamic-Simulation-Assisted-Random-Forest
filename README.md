@@ -17,8 +17,6 @@
 
 > *Copyright & License Notice: This is the author's accepted manuscript of an article published in Measurement, Vol. 251, 117252 (2025), available online at https://doi.org/10.1016/j.measurement.2025.117252. Shared for non-commercial personal academic access under a [CC BY-NC-ND](https://creativecommons.org/licenses/by-nc-nd/4.0/) license.*
 
-> **Code & Data Availability Statement:** Due to confidentiality constraints on the thermodynamic simulation model and industrial monitoring data, source code and datasets are not publicly hosted here. This page provides the freely accessible Accepted Manuscript and methodological overview for academic reference.
-
 ---
 
 ## 🔍 Research Problem: Data Scarcity & Black-Box Explainability
