@@ -36,7 +36,7 @@ To bridge physics-based domain knowledge and data-driven learning, this work pro
 
 ---
 
-## 🧠 Methodology Overview
+## ⚙️ Methodology Overview
 
 1. **Thermodynamic Parameter Fine-Tuning:** A calibrated 1D thermodynamic diesel engine model simulates five representative combustion-chamber faults—cylinder head cracking (`F1`), piston ablation (`F2`), liner wear (`F3`), piston ring wear (`F4`), and ring sticking (`F5`)—by systematically tuning physical boundary and geometric parameters (surface temperature, bore diameter, and blow-by mass flow).
 2. **SHAP-Guided Parameter Selection:** Rather than feeding all thermodynamic outputs blindly into a classifier, **Tree SHAP** quantifies the marginal contribution of each simulated variable to select a compact, physically meaningful subset of diagnostic indicators.
