@@ -7,15 +7,28 @@
 [![Free PDF](https://img.shields.io/badge/PDF-Accepted_Manuscript-brightgreen)](https://zhao62.github.io/Thermodynamic-Simulation-Assisted-Random-Forest/Thermodynamic-Simulation-Assisted-Random-Forest-Luo-2025.pdf)
 [![Project Page](https://img.shields.io/badge/Website-Project_Page-informational)](https://zhao62.github.io/Thermodynamic-Simulation-Assisted-Random-Forest/)
 [![Journal](https://img.shields.io/badge/Measurement_(Elsevier)-2025-orange)](https://doi.org/10.1016/j.measurement.2025.117252)
+[![Code & Dataset](https://img.shields.io/badge/Code_%26_Data-ts--rf.github.io-success)](https://ts-rf.github.io/)
 
 ---
 
 ### 📄 Free Full-Text Access (Open-Access Accepted Manuscript)
 
 * **Download Free PDF:** **[Thermodynamic-Simulation-Assisted-Random-Forest-Luo-2025.pdf](https://zhao62.github.io/Thermodynamic-Simulation-Assisted-Random-Forest/Thermodynamic-Simulation-Assisted-Random-Forest-Luo-2025.pdf)**
+* **Interactive Project Page (Code & Dataset):** **[https://ts-rf.github.io/](https://ts-rf.github.io/)** *(Open-source code, dataset & multilingual interactive demo)*
 * **Publisher Version (Version of Record):** [ScienceDirect (Elsevier)](https://doi.org/10.1016/j.measurement.2025.117252)
 
 > *Copyright & License Notice: This is the author's accepted manuscript of an article published in Measurement, Vol. 251, 117252 (2025), available online at https://doi.org/10.1016/j.measurement.2025.117252. Shared for non-commercial personal academic access under a [CC BY-NC-ND](https://creativecommons.org/licenses/by-nc-nd/4.0/) license.*
+
+---
+
+## 💻 Open-Source Code, Dataset & Interactive Demo
+
+The first author has established an interactive companion project page hosting open-source code and dataset for this work:  
+👉 **[https://ts-rf.github.io/](https://ts-rf.github.io/)**
+
+* **Code & Pipeline:** Complete model training, feature selection, and Random Forest classification implementation.
+* **Interactive SHAP Visualizations:** Online exploration of local waterfall plots and global beeswarm/interaction interpretations.
+* **Multilingual Platform:** Available in 14 languages (English, 简体中文, Español, Français, 日本語, 한국어, etc.).
 
 ---
 
