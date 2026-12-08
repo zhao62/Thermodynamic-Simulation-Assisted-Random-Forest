@@ -8,7 +8,7 @@
 [![Project Page](https://img.shields.io/badge/Website-Project_Page-informational)](https://zhao62.github.io/Thermodynamic-Simulation-Assisted-Random-Forest/)
 [![Journal](https://img.shields.io/badge/Measurement_(Elsevier)-2025-orange)](https://doi.org/10.1016/j.measurement.2025.117252)
 [![Code & Dataset](https://img.shields.io/badge/Code_%26_Data-ts--rf.github.io-success)](https://ts-rf.github.io/)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=k82TzLwAAAAJ&hl=en)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4)](https://scholar.google.com/citations?user=k82TzLwAAAAJ&hl=en)
 
 ---
 
